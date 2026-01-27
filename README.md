@@ -5,10 +5,9 @@
 | **Course**          | CSCI111 - CS1: Foundations of Computer Science |
 | **Section**         | 3                                              |
 | **Semester**        | Fall 2020                                      |
-| **Student**         | A Student                                      |
+| **Student Name**    | John Doe                                       |
 | **Mav Username**    | astudent                                       |
 | **GitHub Username** | gituser123                                     |
-| **Repository**      | https://github.com/rambasnet/csci000-astudent  |
 
 ## Assignments
 
