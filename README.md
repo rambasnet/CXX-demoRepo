@@ -1,4 +1,4 @@
-# Title - FIXME
+# CSCI 111
 
 | Name                | Value                                          |
 | :------------------ | :--------------------------------------------- |
@@ -11,22 +11,22 @@
 
 ## Assignments
 
-### Assignment #2
+### Assignment #1
 
 | Name        | Value                                                                           |
 | :---------- | :------------------------------------------------------------------------------ |
-| Name        | Egypt                                                                           |
-| Description | [egypt problem on Kattis](https://open.kattis.com/problems/egypt)               |
+| Name        | A1-Stdio                                                                           |
+| Description | Problem that teaches input and output               |
 | Due Date    | 1-Feb-2020                                                                      |
 | Status      | Complete                                                                        |
 | Self Grade  | 80/100                                                                          |
 | Notes       | completed the solution; couldn't write test cases                               |
 
-### Assignment #1
+### Assignment #0
 
 | Name        | Value                                                                                                                            |
 | :---------- | :------------------------------------------------------------------------------------------------------------------------------- |
-| Name        | Hello World                                                                                                                      |
+| Name        | A0-hello                                                                                                                      |
 | Description | A basic hello world program                                                                                                      |
 | Due Date    | 1-Jan-20                                                                                                                         |
 | Status      | Done                                                                                                                             |
@@ -35,22 +35,22 @@
 
 ## Labs
 
-### Lab #2
+### Lab #1
 
 | Name        | Value                                                                    |
 | :---------- | :----------------------------------------------------------------------- |
-| Name        | 2 - Functions and Unittest Lab                                           |
+| Name        | L1 - Functions and Unittest Lab                                           |
 | Description | Lab covering standard input and output                                   |
 | Due Date    | 10-Jan-20                                                                |
 | Status      | complete                                                                 |
 | Self Grade  | 100/100                                                                  |
 | Notes       | typed the given code stub; fixed all the fixmes; learned about stdio     |
 
-### Lab #1
+### Lab #0
 
 | Name        | Value                                                                                         |
 | :---------- | :-------------------------------------------------------------------------------------------- |
-| Name        | 1 - Std IO Lab                                                                                |
+| Name        | L0 - Std IO Lab                                                                                |
 | Description | Lab covering standard input and output                                                        |
 | Due Date    | 10-Jan-20                                                                                     |
 | Status      | complete                                                                                      |
